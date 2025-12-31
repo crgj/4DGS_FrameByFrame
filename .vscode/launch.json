@@ -1,0 +1,47 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Single Frame Train",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/train.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "-s",
+                "/home/crgj/wdd/data/new/girl/frame00040",
+                "-m",
+                "/home/crgj/wdd/output/girl/frame00040",
+                "--iterations",
+                "30000"
+            ]
+        },
+        {
+            "name": "Seq Train (Frame-by-Frame)",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/seq_train.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "-s",
+                "/home/crgj/wdd/data/new/laodan/",
+                "-o",
+                "/home/crgj/wdd/output/laodan/",
+                "--k",
+                "2",
+                "--iter_first",
+                "20000",
+                "--iter_key",
+                "5000",
+                "--iter_nonkey",
+                "2000",
+                "--lambda_pos",
+                "0.1",
+                "--lambda_pos2",
+                "0.5"
+            ]
+        }
+    ]
+}
